@@ -1,0 +1,6 @@
+*.la
+*.o
+*.out
+parser.c
+lex.yy.c
+a.out
